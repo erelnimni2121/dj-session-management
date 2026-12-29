@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.log
+__pycache__/
+
+bin/*
+!bin/dj_config.txt
+*.o
+*.exe
