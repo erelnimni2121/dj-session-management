@@ -1,0 +1,10 @@
+# Synthetic demonstration configuration; no actual audio is bundled.
+app_name=DJ Session Manager
+version=1.0
+library_track_1=MP3,Demo Track One,{Demo Artist A;},180,124,320,1
+library_track_2=WAV,Demo Track Two,{Demo Artist B;},210,126,44100,16
+library_track_3=MP3,Demo Track Three,{Demo Artist C;},240,128,256,1
+controller_cache_size=2
+bpm_tolerance=10
+auto_sync=true
+demo_mix=1,2,3,1
